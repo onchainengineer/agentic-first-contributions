@@ -21,6 +21,14 @@ Most LLM frameworks need an API key to run. Running tests can cost money. A full
 
 **Never commit API keys.** Check the `.gitignore`. If `.env` is not there, do not put your keys in one.
 
+### Test a quote without spending credits
+
+If an API publishes a model catalog, fetch it separately from the job endpoint. Use synthetic inputs to check that the model accepts the operation, duration and resolution. Require exactly one matching rate. Keep the model, price revision and estimate with the test result.
+
+Save a catalog snapshot for unit tests so a provider price change does not break them. When someone approves a live run, refresh the estimate against the current catalog. If the input, model or rate changed, ask for approval again before submitting a job.
+
+For a [reproducible media API example](https://github.com/agentskills/agentskills/discussions/700), compare the same five-second draft against two public catalog snapshots. The estimate changed from USD 0.879200 to USD 0.897145 after a pricing revision. The check reads the catalog and validates the request locally. It sends no image and starts no generation job.
+
 ### Environment Variables
 
 Most projects expect keys in environment variables:
