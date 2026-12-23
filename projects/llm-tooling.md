@@ -149,3 +149,11 @@ Containers for machine learning.
 
 - [Agent Frameworks](agent-frameworks.md) — projects built on top of this tooling
 - [How to Evaluate Projects](../guides/how-to-evaluate.md)
+### [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator)
+
+MIT-licensed Node.js 24 toolkit for offline AI chat format conversion across OpenAI, Anthropic, and Gemini schemas, plus live routing through Ollama or OpenRouter.
+
+- **Stack**: TypeScript, Node.js 24 (zero runtime dependencies, built-in 
+ode --test)
+- **Good for**: Bug fixes in protocol adapters, SSE stream parsing, edge-case validation, and offline unit tests
+- **Why start here**: Every starter issue includes a self-contained offline reproduction script that runs with no API keys or paid accounts.

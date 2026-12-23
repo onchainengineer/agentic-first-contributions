@@ -198,3 +198,6 @@ projects:
   - repo: openai/evals
     category: evals-observability
     language: Python
+  - repo: AryanPatelx/free-model-aggregator
+    category: llm-tooling
+    language: TypeScript
